@@ -59,7 +59,18 @@ document.addEventListener("DOMContentLoaded", function (e) {
             rights += "&lic=by,nc,sa,ncsa,s,splus,pd,cc0";
           }
           break;
-
+          
+        case "curationist":
+          rights = "";
+          if (form.commercial && form.modify) {
+            rights += "";
+          } else if (form.commercial) {
+            rights += "";
+          } else if (form.modify) {
+            rights += "";
+          }
+          break;
+          
         case "europeana":
           rights = "+AND+RIGHTS%3A*creative*+";
           if (form.commercial && form.modify) {
